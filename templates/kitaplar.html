@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block baslik %}Kitaplar{% endblock %}
+
+{% block icerik %}
+
+    <h1>Kitap Listesi</h1>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Kitap Adı</th>
+            <th>Yazar</th>
+            <th>Yıl</th>
+        </tr>
+
+        {% for kitap in kitaplar %}
+        <tr>
+            <td>{{ kitap[0] }}</td>
+            <td>{{ kitap[1] }}</td>
+            <td>{{ kitap[2] }}</td>
+            <td>{{ kitap[3] }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+{% endblock %}

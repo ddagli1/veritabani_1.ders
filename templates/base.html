@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block baslik %}Kütüphanem{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="/">Ana Sayfa</a>
+        <a href="/kitaplar">Kitaplar</a>
+    </nav>
+
+    <div class="icerik">
+        {% block icerik %}{% endblock %}
+    </div>
+
+    <footer>
+        <p>Veritabani</p>
+    </footer>
+
+</body>
+</html>
